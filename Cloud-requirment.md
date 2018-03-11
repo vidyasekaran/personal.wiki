@@ -23,3 +23,6 @@ https://medium.com/@joeldg/robust-application-design-on-aws-an-advanced-guide-to
 
 Architecting on AWS: the best services to build a two-tier application
 https://cloudacademy.com/blog/architecting-on-aws-the-best-services-to-build-a-two-tier-application/
+
+Enterprise ARchitect docker
+https://hub.docker.com/r/suchja/ea-lite/
