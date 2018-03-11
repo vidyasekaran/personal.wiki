@@ -29,3 +29,8 @@ https://hub.docker.com/r/suchja/ea-lite/
 
 Docker Reference Architecture: Docker EE Best Practices and Design Considerations
 https://success.docker.com/article/docker-reference-architecture-docker-ee-best-practices-and-design-considerations
+
+Microservices Architecture for Enterprises
+https://www.thoughtworks.com/insights/blog/microservices-architecture-for-enterprises
+
+Microservices and Enterprise Architecture: When Two Worlds Meet
