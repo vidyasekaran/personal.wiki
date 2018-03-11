@@ -26,3 +26,6 @@ https://cloudacademy.com/blog/architecting-on-aws-the-best-services-to-build-a-t
 
 Enterprise ARchitect docker
 https://hub.docker.com/r/suchja/ea-lite/
+
+Docker Reference Architecture: Docker EE Best Practices and Design Considerations
+https://success.docker.com/article/docker-reference-architecture-docker-ee-best-practices-and-design-considerations
