@@ -31,3 +31,4 @@ If i don't have a priority on water being full and not attentive the water will 
 
 Priority - Prioritize what is important - as a divine being we want to be happy all the time so give 1st and only Priority and be very very attentive then you will always be HAPPY.
  
+I deeply feel nobody is caring me
