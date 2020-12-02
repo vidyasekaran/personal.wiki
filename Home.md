@@ -32,3 +32,26 @@ If i don't have a priority on water being full and not attentive the water will 
 Priority - Prioritize what is important - as a divine being we want to be happy all the time so give 1st and only Priority and be very very attentive then you will always be HAPPY.
  
 I deeply feel nobody is caring me
+
+
+# How To Finish Fear And Anxiety?
+
+If i keep telling myself "I will fall, fall, fall" then you need to start inner talk and tell you won't fall
+Write down what are you feeling that which can occur? then write an counter thought - this way we can train our inner baby how to encounter.
+We need to train our Mind jumping all the time...
+
+you teach this child the right way to behave - DONT ALLOW IT TO TALK WHICH WILL 
+
+SUCESS IS 100% CERTAIN FOR ME
+SUCESS IS 100% CERTAIN FOR ME
+SUCESS IS 100% CERTAIN FOR ME
+SUCESS IS 100% CERTAIN FOR ME
+
+IF YOU FEEL YOU ARE GOING TO FAIL  - SAY TO YOURSELF THAT YOU WILL SUCEED 100% (HAVE INNER DIALOG LIKE THIS AND YOU CAN MAKE IT TO SUCCEED)
+
+READING - WATCHING - THINKING - YOU WILL GET THE SANSKAR. This mind is a child you will have to sterile energy of information, thoughts and then feed it
+instead of feeding negative , feed positive, compassion, then see your mind. We are what we listen, watch and think. don't listen to something you don't want to be. 
+
+WHAT YOU WATCH AND SEE AND THINK WILL BECOME THE NUTRITION OF YOURSELF 
+
+If we keep consuming some negative for very long time then we will feel it. 
