@@ -1,3 +1,15 @@
+
+Power of pure observing jk
+https://youtu.be/4l92xfMO808
+
+
+How to meditate
+https://youtu.be/9jsgIb3CasI
+
+
+
+
+
 ### Train The Mind To Respond, Not React: Part 3: BK Shivani at Vancouver, Canada (English)
 https://www.youtube.com/watch?v=sR6kWaHggeI
 
