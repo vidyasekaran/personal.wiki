@@ -1,3 +1,5 @@
+How to stop believing your thoughts
+https://youtu.be/3joOl6-iagQ
 
 Power of pure observing jk
 https://youtu.be/4l92xfMO808
